@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+
+<TableView fx:id="table" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="500.0" tableMenuButtonVisible="true" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="juan.demo.TableController">
+    <columns>
+        <TableColumn fx:id="id" prefWidth="75.0" text="ID" />
+        <TableColumn fx:id="name" prefWidth="75.0" text="NOMBRE" />
+        <TableColumn fx:id="gender" prefWidth="75.0" text="GENERO" />
+        <TableColumn fx:id="age" prefWidth="75.0" text="EDAD" />
+        <TableColumn fx:id="city" prefWidth="75.0" text="CIUDAD" />
+    </columns>
+    <padding>
+        <Insets bottom="20.0" />
+    </padding>
+    <columnResizePolicy>
+        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+    </columnResizePolicy>
+</TableView>
